@@ -1,5 +1,4 @@
 # My Daily Journal — Tugas PHP CRUD (Read Data)
----
 
 ## Identitas Mahasiswa
 
