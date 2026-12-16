@@ -16,7 +16,6 @@
         </div>
     </div>
 
-        
     <div class="row">
         <div class="table-responsive">
             <table class="table table-hover">
@@ -67,8 +66,6 @@
         </div>
     </div>
 </div>
-<?php
-include "upload_foto.php";
 
 <script>
     function loadData(keyword = '') {
@@ -96,6 +93,9 @@ include "upload_foto.php";
         }
     });
 </script>
+
+<?php
+include "upload_foto.php";
 
 //jika tombol simpan diklik
 if (isset($_POST['simpan'])) {
