@@ -43,24 +43,24 @@
                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
                     <form method="post" action="" enctype="multipart/form-data">
-                    <div class="modal-body">
-                        <div class="mb-3">								
-                            <label for="judul" class="form-label">Judul</label>
-                            <input type="text" class="form-control" name="judul" placeholder="Tuliskan Judul Artikel" required>
+                        <div class="modal-body">
+                            <div class="mb-3">								
+                                <label for="judul" class="form-label">Judul</label>
+                                <input type="text" class="form-control" name="judul" placeholder="Tuliskan Judul Artikel" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="isi">Isi</label>
+                                <textarea class="form-control" placeholder="Tuliskan Isi Artikel" name="isi" required></textarea>
+                            </div>
+                            <div class="mb-3">
+                                <label for="gambar" class="form-label">Gambar</label>
+                                <input type="file" class="form-control" name="gambar">
+                            </div>
                         </div>
-                        <div class="mb-3">
-                            <label for="isi">Isi</label>
-                            <textarea class="form-control" placeholder="Tuliskan Isi Artikel" name="isi" required></textarea>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                            <input type="submit" value="simpan" name="simpan" class="btn btn-primary">
                         </div>
-                        <div class="mb-3">
-                            <label for="gambar" class="form-label">Gambar</label>
-                            <input type="file" class="form-control" name="gambar">
-                        </div>
-                    </div>
-                    <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                        <input type="submit" value="simpan" name="simpan" class="btn btn-primary">
-                    </div>
                     </form>
                 </div>
             </div>
